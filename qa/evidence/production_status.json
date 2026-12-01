@@ -1,0 +1,39 @@
+{
+  "last_run": {
+    "run_id": "RUN-20261201T175554-80aad4",
+    "batch_id": "R02-A-window-2026-12-01-1130",
+    "at": "2026-12-01T17:55:54.378Z",
+    "status": "success",
+    "counts": {
+      "items": 11,
+      "created": 0,
+      "updated": 0,
+      "unchanged": 5,
+      "evidence_appended": 0,
+      "duplicates_linked": 0,
+      "sources_added": 0,
+      "failed": 0
+    }
+  },
+  "last_full_success": {
+    "run_id": "RUN-20261201T175554-80aad4",
+    "batch_id": "R02-A-window-2026-12-01-1130",
+    "at": "2026-12-01T17:55:54.378Z"
+  },
+  "last_full_coverage": {
+    "cutoff": "2026-12-01T11:30:00-05:00",
+    "window_start": "2026-11-25",
+    "window_end": "2026-12-01",
+    "window_end_partial": true
+  },
+  "outstanding_failures": [],
+  "record_counts": {
+    "masters": 29,
+    "updates": 1,
+    "duplicates": 5,
+    "sources": 40,
+    "revisions": 35,
+    "runs": 4,
+    "gaps": 22
+  }
+}

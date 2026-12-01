@@ -1,0 +1,50 @@
+【MBA 案例笔记】CMS 更新 MFP 数据文件（2026-11-25）：公布 2027/2028 年通胀调整后的 MFP；Farxiga、Januvia、Janumet、Ofev、Pomalyst 的 MFP 截至 2027-12-31
+研究截止：2026-12-01 11:30 ET（America/New_York）｜事件 ID：EVT-20261125-CMS-MFP-DATAFILE｜状态：已定案｜证据：A 官方原文已核
+
+一、背景与原始事实
+1. Eliquis（NDC 00003-0893-21 等）的 Single MFP per 30 DES：2026-01-01 至 12-31 为 $231.00；2027-01-01 至 12-31 为 $237.25；2028-01-01 起为 $245.23（As of 11/23/2026）。（CSV 行：IPAY=2026，Selected Drug Name=ELIQUIS; ELIQUIS SPRINKLE）
+2. 其他例子（2026 / 2027 / 2028）：Jardiance $197.00 / $202.33 / $209.14；Enbrel $2,355.00 / $2,418.70 / $2,500.09；Imbruvica $9,319.00 / $9,571.07 / $9,893.12；Ozempic/Rybelsus/Wegovy（IPAY2027）2027 年 $274.00、2028 年 $283.22。（CSV 列 Single MFP per 30 DES / MFP Effective Date）
+3. Farxiga、Januvia（IPAY2026）以及 Janumet/Janumet XR、Ofev、Pomalyst（IPAY2027）的 2027 年行：Type of Update=Deselect，Remarks=NDC deselected from negotiation program with end date of 12/31/2027，As of 11/23/2026。（CSV 列 Type of Update / Remarks）
+4. Entresto、Xarelto、Stelara 的 MFP 截止日为 2026-12-31（As of 11/25/2025）；NovoLog/Fiasp 同为 2026-12-31（As of 4/20/2026）。这些是更早的变更，不属于本次新进展。（CSV 列 As of Date）
+5. CMS 页面把该 ZIP 标注为 (November 25, 2026)；ZIP 内 CSV 的时间戳为 2026-11-25 14:38。（页面 Selected Drugs and Negotiated Prices 的文件列表）
+
+二、此前状态（baseline）
+此前公布的是各药首个价格适用年度的 MFP（如 Eliquis 2026 年 $231）。11/25 之前的文件版本本次没有取得，无法逐行比较；只能根据 As of Date = 11/23/2026 判断哪些行是本次新增或改动。
+
+三、本次差异（what changed）
+① 2027 年起适用的是通胀调整后的价格，而不是最初公布的 MFP；② 新增 5 个药品的 MFP 截止日（2027-12-31）。
+
+四、影响对象与机制
+对象：Part D sponsor / PBM；Pharmacy；Manufacturer（selected drugs）；Pricing / GTN；Market access / Contracting
+渠道/福利：Medicare Part D｜pharmacy
+机制：Part D 的协商价格上限 = 当年 MFP + 配药费；药房的 MFP 补差和 MTF 对账都按当年价格计算。被 deselect 的药品在 2028 年不再适用 MFP。
+
+五、商业含义（推断，需标注）
+Part D 计划和药房：2027-01-01 起的理赔定价与 MTF 补差须使用 2027 年价格；制造商：2027 年 GTN 预测应按调整后的 MFP 计算；Farxiga/Januvia/Janumet/Ofev/Pomalyst：2028 年 Part D 投标和返利谈判不应再假设有 MFP。
+[推断] 被 deselect 通常对应“仿制药/生物类似药已真实上市”的认定（CMS 对 Xeljanz/Xolair 就是这么表述的），但本文件没有写明这 5 个药的原因；这是推断，待核实。
+
+六、关键日期
+数据发布日：2026-11-25 — 页面标注的 ZIP 日期；ZIP 内文件时间戳 14:38
+数据 As-of 日：2026-11-23 — 数据文件 As of Date
+价格适用期开始：2027-01-01 — CY2027 通胀调整后 MFP 适用期起点
+价格适用期结束：2027-12-31 — 5 个被 deselect 药品的 MFP 截止日
+价格适用期开始：2028-01-01 — CY2028 通胀调整后 MFP 适用期起点
+
+七、讨论题
+1) 若该政策按现状定案/执行，对哪类患者、哪个处方或配药环节影响最大？
+2) 该结论能否外推到 Commercial/Medicaid/Exchange？需要什么证据？
+3) 最容易被误读的一点：Remarks 虽写 “deselected”，但 MFP End Date 是 2027-12-31，即 2027 全年仍适用 MFP，并非立即失效；另外，2027 年适用的价格不是最初公布的 MFP。
+
+八、不确定性与下一步
+已知：数据文件的列值与 Remarks 已逐行读取确认。
+仍缺：5 个药被 deselect 的具体依据（例如是否认定仿制药/生物类似药已真实上市）及认定日期，文件没有写明；旧版文件无法对比。
+受影响的决策：2028 年 Part D 投标（通常在 6 月第一个星期一提交）、2028 年返利与层级谈判、2027 年 GTN 预测。
+下一步查：CMS：Negotiation Program 的 deselection/removal 说明或 HPMS memo；FDA Orange Book：dapagliflozin、sitagliptin（含 /metformin）、nintedanib、pomalidomide 的仿制药批准与上市状态。
+
+来源
+- CMS｜CMS_Negotiation_Program_Selected_Drug_List_and_Maximum_Fair_Price_Data_File_20261125.csv（ZIP 内）｜2026-11-25｜定位：CSV 行：IPAY=2026，Selected Drug Name=ELIQUIS; ELIQUIS SPRINKLE
+  https://www.cms.gov/files/zip/selected-drug-list-mfp-data-file.zip
+- CMS｜Selected Drugs and Negotiated Prices（页面；ZIP 标注 November 25, 2026）｜2026-11-25｜定位：页面 Selected Drugs and Negotiated Prices 的文件列表
+  https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices
+- CMS Newsroom｜CMS Announces Lower Negotiated Prices for 13 High-Cost Drugs｜2026-11-23｜定位：推断
+  https://www.cms.gov/newsroom/press-releases/cms-announces-lower-negotiated-prices-13-high-cost-drugs

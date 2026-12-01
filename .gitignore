@@ -1,0 +1,4 @@
+.DS_Store
+**/node_modules/
+**/*.raw
+source/data/store/store.json

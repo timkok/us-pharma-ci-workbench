@@ -1,0 +1,41 @@
+{
+ "cutoff": "2026-12-01T11:30:00-05:00",
+ "window_start": "2026-11-25",
+ "window_end": "2026-12-01",
+ "window_end_partial": true,
+ "window_end_partial_until": "2026-12-01T11:30:00-05:00",
+ "prior_cutoff": "2026-12-01T07:00:00-05:00",
+ "checked": [
+  {
+   "source": "Federal Register Public Inspection current / available_on=2026-12-01",
+   "range": "备案时刻对照 07:00–11:30 ET",
+   "status": "完成。12/1 08:45 的药品/器械/DEA 相关文件已纳入或在缺口中说明；11/30 16:15 的 DEA 终版规则（早于 R01 截止但 R01 未收入）作为补录纳入，事件日保留 11/30。"
+  },
+  {
+   "source": "Federal Register 12/1 正式刊载文本",
+   "range": "publication_date=2026-12-01",
+   "status": "完成（45 条）。无 CMS/FDA/DEA 药品支付类终版或拟议规则；其余为会议通知等，因上线时刻不确定且商业意义有限未建事件。"
+  },
+  {
+   "source": "CMS MFP 数据文件 ZIP 与谈判价格页面",
+   "range": "与 R01 快照哈希比对",
+   "status": "完成，文件未变化（跳过模型）。"
+  },
+  {
+   "source": "CMS Newsroom 首页",
+   "range": "与 R01 抓取比对",
+   "status": "完成，未见新稿。press-releases 子页 404。"
+  },
+  {
+   "source": "FDA Press Announcements",
+   "range": "2026 年 11–12 月列表",
+   "status": "完成，最新仍为 11/23，与 R01 一致。"
+  },
+  {
+   "source": "FDA Drug Alerts and Statements",
+   "range": "2026-12-01 抓取",
+   "status": "完成，未见窗口内新的药品警报。"
+  }
+ ],
+ "complete": true
+}
