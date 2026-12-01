@@ -2,3 +2,5 @@
 **/node_modules/
 **/*.raw
 source/data/store/store.json
+__pycache__/
+*.pyc
